@@ -1,0 +1,8 @@
+# Claude Code 로컬 전용 설정 (이 PC의 권한 허용 목록)
+.claude/settings.local.json
+
+# OS
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store
